@@ -4,7 +4,8 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Howard Park — Portfolio</title>
+  <title>Howard Park | Unity Engineer &amp; Interactive 3D</title>
+  <meta name="description" content="Howard Park builds interactive 3D experiences, XR interfaces, and tools with Unity and C#. See selected work from Octi, Evara VR, Meta, and FiveMics.">
   <link rel="stylesheet" href="stylesheet_main.css">
 </head>
 <body>
@@ -12,7 +13,7 @@
   <div class="header" id="top">
     <div class="name">
       <h1>HOWARD PARK</h1>
-      <h3>UNITY GAME PROGRAMMING PORTFOLIO</h3>
+      <p class="site-tagline">Unity Engineer <span aria-hidden="true">|</span> Interactive 3D Experiences, Interfaces &amp; Tools</p>
       <p class="location">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" /></svg>
         Los Angeles, CA
@@ -22,39 +23,89 @@
       <div class="header-links">
         <div class="contact-icons">
           <a href="mailto:howard.park@nyu.edu" title="Email" class="icon-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" /></svg></a>
-          <a href="https://www.linkedin.com/in/howardjaypark/" target="_blank" title="LinkedIn" class="icon-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" /></svg></a>
-          <a href="Howard Park - Resume.pdf" target="_blank" title="Resume" class="icon-link resume-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" /></svg></a>
+          <a href="https://www.linkedin.com/in/howardjaypark/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="icon-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" /></svg></a>
+          <a href="Howard Park - Resume.pdf" target="_blank" rel="noopener noreferrer" title="Resume" class="icon-link resume-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" /></svg></a>
         </div>
       </div>
     </div>
 
-  <nav class="site-nav">
-    <a href="index.html" class="nav-link active">Professional</a>
+  <nav class="site-nav" aria-label="Portfolio">
+    <a href="index.html" class="nav-link active" aria-current="page">Professional</a>
     <a href="personal-projects.html" class="nav-link">Personal Projects</a>
     <a href="about-me.html" class="nav-link">About Me</a>
     <!-- <a href="devlog.html" class="nav-link">Tower Arena Devlog</a> -->
   </nav>
 
-  <div class="portfolio">
-    <div class="projects-grid">
+  <main class="portfolio portfolio-home" id="main-content">
+    <section class="portfolio-intro" aria-labelledby="intro-heading">
+      <p class="portfolio-kicker">Unity / C# / XR</p>
+      <h2 id="intro-heading">I build interactive 3D experiences and the tools behind them.</h2>
+      <p class="portfolio-intro-copy">My work spans social AR at Octi, motion-tracked installations at Evara VR, tools for Meta Horizon Worlds, and game backend development at FiveMics.</p>
+      <div class="portfolio-actions">
+        <a class="portfolio-action portfolio-action-primary" href="#selected-work">See selected work</a>
+        <a class="portfolio-action" href="Howard%20Park%20-%20Resume.pdf">View résumé (PDF)</a>
+      </div>
+    </section>
+
+    <h2 id="selected-work" class="portfolio-section-title">Selected professional work</h2>
+    <div class="projects-grid professional-grid">
+
+      <!-- ULTRAVIOLET -->
+      <section class="project" id="ultraviolet">
+        <div class="carousel" id="carousel-ultraviolet">
+          <div class="carousel-track">
+            <div class="carousel-slide"><video src="Ultraviolet/Octi Demo.mp4" poster="Ultraviolet/Octi_Screenshot.jpg" controls muted loop preload="metadata"></video></div>
+            <div class="carousel-slide"><video src="Ultraviolet/RPReplay_Final1653077002.mp4" controls muted loop preload="metadata"></video></div>
+          </div>
+          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
+          <div class="carousel-dots"></div>
+        </div>
+        <div class="project-info">
+          <h2 class="project-title"><a href="https://www.ultraviolet.club/" target="_blank" rel="noopener noreferrer">Octi / Ultraviolet</a></h2>
+          <h3 class="project-role">Unity Lead / Network Engineer</h3>
+          <p class="project-discipline">Social AR &amp; multiplayer prototyping</p>
+          <p class="project-summary">Built AR camera features and led development of a Unity multiplayer prototype for Octi. Used Mirror for multiplayer and integrated Unity builds into the existing deployment pipeline.</p>
+        </div>
+      </section>
+
+      <!-- AR WORLD -->
+      <section class="project" id="arworld">
+        <div class="carousel" id="carousel-arworld">
+          <div class="carousel-track">
+            <div class="carousel-slide"><video src="ARWorld/ARWorldDemo.mp4" poster="ARWorld/ARWorldBanner.png" controls muted loop preload="metadata"></video></div>
+            <div class="carousel-slide"><iframe src="https://www.youtube.com/embed/hNHSdoVNObk" title="Evara VR installation demo" loading="lazy" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>
+          </div>
+          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
+          <div class="carousel-dots"></div>
+        </div>
+        <div class="project-info">
+          <h2 class="project-title"><a href="https://www.virtualrealitymarketing.com/company/evara-vr/" target="_blank" rel="noopener noreferrer">Evara VR</a></h2>
+          <h3 class="project-role">AR Unity Developer</h3>
+          <p class="project-discipline">Public XR installations</p>
+          <p class="project-summary">Built Unity experiences using face and body tracking, including a motion-controlled game with interactive floor projection.</p>
+        </div>
+      </section>
 
       <!-- META -->
       <section class="project" id="meta-horizon-worlds">
         <div class="carousel" id="carousel-meta">
           <div class="carousel-track">
-            <div class="carousel-slide"><video src="Meta/Portal Recording 2.mp4" controls muted loop preload="metadata"></video></div>
+            <div class="carousel-slide"><video src="Meta/Portal Recording 2.mp4" poster="Meta/Horizon Worlds Portal.webp" controls muted loop preload="metadata"></video></div>
             <div class="carousel-slide"><video src="Meta/Portal Recording.mp4" controls muted loop preload="metadata"></video></div>
             <div class="carousel-slide"><img src="Meta/Horizon Worlds Portal.webp" alt="Horizon Worlds Portal VFX"></div>
             <div class="carousel-slide"><img src="Meta/Portal2.jpg" alt="Horizon Worlds Portal 2"></div>
           </div>
-          <button class="carousel-btn carousel-prev">&#8249;</button>
-          <button class="carousel-btn carousel-next">&#8250;</button>
+          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
           <div class="carousel-dots"></div>
         </div>
         <div class="project-info">
-          <h2 class="project-title"><a href="https://horizon.meta.com/" target+"_nlank">Meta Horizon Worlds</a></h2>
+          <h2 class="project-title"><a href="https://horizon.meta.com/" target="_blank" rel="noopener noreferrer">Meta Horizon Worlds</a></h2>
           <h3 class="project-role">Technical Artist</h3>
-          <p class="project-summary" title="Supported the visual development and production of portals and worlds for Meta's Horizon Worlds.">Supported visual development and production of portals and worlds.</p>
+          <p class="project-discipline">Unity tools &amp; real-time visuals</p>
+          <p class="project-summary">Built a Unity sandbox for audio engineers to test ambient and avatar sounds. Wrote shaders and supported seasonal content for Horizon Worlds.</p>
         </div>
       </section>
 
@@ -67,50 +118,15 @@
             <div class="carousel-slide"><img src="FiveMics/3.jpg" alt="FiveMics screenshot 3"></div>
             <div class="carousel-slide"><img src="FiveMics/4.jpg" alt="FiveMics screenshot 4"></div>
           </div>
-          <button class="carousel-btn carousel-prev">&#8249;</button>
-          <button class="carousel-btn carousel-next">&#8250;</button>
+          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
           <div class="carousel-dots"></div>
         </div>
         <div class="project-info">
-          <h2 class="project-title"><a href="https://fivemics.io/" target="_blank">FiveMics</a></h2>
+          <h2 class="project-title"><a href="https://fivemics.io/" target="_blank" rel="noopener noreferrer">FiveMics</a></h2>
           <h3 class="project-role">Network Engineer</h3>
-          <p class="project-summary" title="Digitized a hip-hop CCG with AWS auth and system design scoping.">Digitized a hip-hop CCG with AWS auth and system scoping.</p>
-        </div>
-      </section>
-
-      <!-- ULTRAVIOLET -->
-      <section class="project" id="ultraviolet">
-        <div class="carousel" id="carousel-ultraviolet">
-          <div class="carousel-track">
-            <div class="carousel-slide"><video src="Ultraviolet/Octi Demo.mp4" controls muted loop preload="metadata"></video></div>
-            <div class="carousel-slide"><video src="Ultraviolet/RPReplay_Final1653077002.mp4" controls muted loop preload="metadata"></video></div>
-          </div>
-          <button class="carousel-btn carousel-prev">&#8249;</button>
-          <button class="carousel-btn carousel-next">&#8250;</button>
-          <div class="carousel-dots"></div>
-        </div>
-        <div class="project-info">
-          <h2 class="project-title"><a href="https://www.ultraviolet.club/" target="_blank">Ultraviolet</a></h2>
-          <h3 class="project-role">Unity Lead / Network Engineer</h3>
-          <p class="project-summary" title="Led Unity transition, built multiplayer backend, and shipped scalable social games.">Led Unity transition, built multiplayer backend, and shipped social games.</p>
-        </div>
-      </section>
-
-      <!-- AR WORLD -->
-      <section class="project" id="arworld">
-        <div class="carousel" id="carousel-arworld">
-          <div class="carousel-track">
-            <div class="carousel-slide"><video src="ARWorld/ARWorldDemo.mp4" controls muted loop preload="metadata"></video></div>
-            <div class="carousel-slide"><iframe src="https://www.youtube.com/embed/hNHSdoVNObk" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>
-          </div>
-          <button class="carousel-btn carousel-prev">&#8249;</button>
-          <button class="carousel-btn carousel-next">&#8250;</button>
-          <div class="carousel-dots"></div>
-        </div>
-        <div class="project-info">
-          <h2 class="project-title"><a href="https://www.virtualrealitymarketing.com/company/evara-vr/" target="_blank">Evara VR</a></h2>
-          <h3 class="project-role">AR Unity Developer</h3>
-          <p class="project-summary" title="Developed XR features including facial tracking, body tracking, and object placement.">Developed XR features including face and body tracking.</p>
+          <p class="project-discipline">Multiplayer backend &amp; player accounts</p>
+          <p class="project-summary">Built AWS APIs for registration, sign-in, and player profiles. Worked with designers to integrate onboarding into the Unity client.</p>
         </div>
       </section>
 
@@ -118,23 +134,24 @@
       <section class="project" id="tandononline">
         <div class="carousel" id="carousel-tandon">
           <div class="carousel-track">
-            <div class="carousel-slide"><video src="TandonOnline/CraneGameDemo.mp4" controls muted loop preload="metadata"></video></div>
+            <div class="carousel-slide"><video src="TandonOnline/CraneGameDemo.mp4" poster="TandonOnline/TandonOnline.jpg" controls muted loop preload="metadata"></video></div>
             <div class="carousel-slide"><video src="TandonOnline/CraneGameInitialPrototype.mp4" controls muted loop preload="metadata"></video></div>
             <div class="carousel-slide"><video src="TandonOnline/CraneGamePrototype2.mp4" controls muted loop preload="metadata"></video></div>
           </div>
-          <button class="carousel-btn carousel-prev">&#8249;</button>
-          <button class="carousel-btn carousel-next">&#8250;</button>
+          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
+          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
           <div class="carousel-dots"></div>
         </div>
         <div class="project-info">
-          <h2 class="project-title"><a href="https://engineering.nyu.edu/academics/programs/digital-learning/online-degree-programs" target="_blank">NYU Tandon Online</a></h2>
+          <h2 class="project-title"><a href="https://engineering.nyu.edu/academics/programs/digital-learning/online-degree-programs" target="_blank" rel="noopener noreferrer">NYU Tandon Online</a></h2>
           <h3 class="project-role">Solo Developer</h3>
-          <p class="project-summary" title="Developed a multiplayer 4-player block-stacking game to teach organizational behavior.">Developed a multiplayer 4-player block-stacking puzzle game.</p>
+          <p class="project-discipline">Interactive learning</p>
+          <p class="project-summary">Built a four-player block-stacking game to teach organizational behavior.</p>
         </div>
       </section>
 
     </div>
-  </div>
+  </main>
 
   <script src="js/carousel.js"></script>
 </body>
