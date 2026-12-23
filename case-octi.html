@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Octi / Ultraviolet | Howard Park</title><meta name="description" content="Led a Unity multiplayer prototype intended to extend Octi’s native iOS social app into shared 3D worlds, without requiring a separate app or account."><link rel="stylesheet" href="stylesheet_main.css"><link rel="stylesheet" href="case-studies.css"><link rel="stylesheet" href="octi-case.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Octi / Ultraviolet | Howard Park</title><meta name="description" content="Embedded a Unity multiplayer prototype in Octi’s native iOS app, integrating account identity, CMS assets, avatar wearables and a 12-device playtest."><link rel="stylesheet" href="stylesheet_main.css"><link rel="stylesheet" href="case-studies.css"><link rel="stylesheet" href="octi-case.css"></head>
 <body class="case-page" style="--case-accent:#694794;--case-tint:#eee9f6">
 <div class="header" id="top">
     <div class="name">
@@ -29,31 +29,20 @@
 <main class="case-shell">
 <a class="case-back" href="index.html#selected-work">Back to selected work</a>
 <section class="case-hero" aria-labelledby="case-title">
-<div class="case-hero-copy"><p class="case-eyebrow">Social AR &amp; multiplayer prototyping</p><h2 id="case-title">Octi / Ultraviolet</h2><p class="case-role">Unity Lead / Network Engineer <span>·</span> 2021–2022</p><p class="case-summary">Built interactive AR camera features and led a small Unity team prototyping shared social experiences.</p><a class="case-company-link" href="https://www.ultraviolet.club/" target="_blank" rel="noopener noreferrer">Company website</a></div>
+<div class="case-hero-copy"><p class="case-eyebrow">Octi / Ultraviolet · Social AR &amp; multiplayer</p><h2 id="case-title">Embedding Unity multiplayer in a native iOS app</h2><p class="case-role">Unity Lead / Network Engineer <span>·</span> 2021–2022</p><p class="case-summary">I led a small Unity team and owned the Unity-side integration of an in-app multiplayer prototype, connecting native account identity, existing digital inventory and an AWS-hosted game server.</p><a class="case-company-link" href="https://www.ultraviolet.club/" target="_blank" rel="noopener noreferrer">Company website</a></div>
 <figure class="case-media case-media-feature"><video controls playsinline preload="metadata" src="Ultraviolet/Octi Demo.mp4" poster="Ultraviolet/Octi_Screenshot.jpg" aria-label="Octi demonstration from my portfolio"></video><figcaption>Octi demonstration from my portfolio</figcaption></figure>
 </section>
 <section class="case-problem" aria-labelledby="case-problem">
-  <p class="case-eyebrow">The problem</p><h3 id="case-problem">How do you turn a native social app into an interactive multiplayer experience without fragmenting the product?</h3>
-  <p class="octi-copy">Octi was an iOS video-creation app with AR effects and an engagement-based rewards system. Users earned points, acquired or traded digital items and used them in AR content; some items corresponded to real products or store discounts. My earlier work on the AR camera included gesture-based 3D interactions and shaders supporting face and body tracking. We wanted a natural extension of this ecosystem: users could enter shared worlds from the social tab, play together, interact and wear their existing items on player avatars. Auctions and other social spaces were part of the broader product vision.</p>
+  <p class="case-eyebrow">The problem</p><h3 id="case-problem">Extend the existing app, not build another one.</h3>
+  <p class="octi-copy">Octi was an iOS video-creation app with AR effects and a rewards system. Users could acquire digital items and wear them in AR videos. Our goal was to extend that existing inventory into shared 3D worlds accessible from the social tab, starting with a multiplayer game. My earlier work on the AR camera included gesture-based 3D interactions and face/body tracking shaders.</p>
 </section>
-<section class="case-block" aria-labelledby="octi-journey">
-  <h3 id="octi-journey">The intended user journey</h3>
-  <figure class="octi-journey">
-    <div class="octi-journey-grid">
-      <article><div class="octi-journey-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="11" y="4" width="26" height="40" rx="5"/><path d="M16 10h16v24H16z"/><path d="m21 17 8 5-8 5z"/></svg></div><p class="octi-step-label">Create</p><h4>AR videos</h4><p>Engage with content and earn points.</p></article>
-      <article><div class="octi-journey-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M7 17h34v25H7zM5 10h38v8H5zM24 10v32"/><path d="M24 10c-8 0-13-3-10-7 3-3 8 1 10 7 2-6 7-10 10-7 3 4-2 7-10 7z"/></svg></div><p class="octi-step-label">Own &amp; trade</p><h4>Personal inventory</h4><p>Collect items across the existing app.</p></article>
-      <article><div class="octi-journey-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="7" y="5" width="34" height="38" rx="5"/><path d="M12 15h24M12 23h11v13H12zM27 23h9v13h-9zM12 10h5"/></svg></div><p class="octi-step-label">Discover</p><h4>Social tab</h4><p>Choose a game, world or shared space.</p></article>
-      <article><div class="octi-journey-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="15" cy="11" r="6"/><circle cx="34" cy="11" r="6"/><path d="M4 37v-9c0-7 6-10 11-10s11 3 11 10v9M25 37v-9c0-7 4-10 9-10s10 3 10 10v9M10 42h30"/></svg></div><p class="octi-step-label">Play together</p><h4>Unity world</h4><p>Meet players and equip existing items.</p></article>
-    </div>
-    <figcaption>Product concept illustration, not screenshots of a released feature. The first prototype focused on multiplayer gameplay and avatar wearables.</figcaption>
-  </figure>
-</section>
+
 <section class="case-block" aria-labelledby="contributions">
-  <h3 id="contributions">My contributions</h3>
+  <h3 id="contributions">My engineering contributions</h3>
   <div class="contribution-grid octi-contributions">
-    <article class="contribution-card"><h4>Native integration</h4><p>Integrated the Unity runtime into the existing Xcode app using Unity as a Library. A button in the iOS app launched the experience, and native code called Unity scripts through the native-to-managed message bridge (UnitySendMessage). I also integrated Unity into the existing iOS-oriented Docker build pipeline.</p><a class="case-read-link" href="https://docs.unity3d.com/2022.2/Documentation/Manual/UnityasaLibrary-iOS.html" target="_blank" rel="noopener noreferrer">Unity as a Library reference</a></article>
-    <article class="contribution-card"><h4>Content reuse &amp; identity</h4><p>Extended the existing item system into wearables for player avatars. To avoid bundling all content with the Unity runtime, we dynamically loaded assets using the CMS already powering the AR camera and in-app store. We passed the existing user ID and authentication token from the native iOS app into Unity. Using those credentials, Unity obtained the API token used to retrieve CMS assets and access the user's inventory. This connected the prototype to the signed-in user's existing content.</p></article>
-    <article class="contribution-card"><h4>Multiplayer proof of concept</h4><p>Led a small Unity team building a Mirror multiplayer game. We deployed a single game-server VM on AWS Lightsail, then tested the flow on multiple phones: launch the app, enter Unity, connect to our server, wait in the lobby, and start when enough players had joined.</p></article>
+    <article class="contribution-card"><h4>Unity-to-iOS integration</h4><p>I partnered with an iOS engineer to define what data crossed the native/Unity boundary and implemented the Unity side. Using Unity as a Library and UnitySendMessage, the prototype received the signed-in user’s ID and auth token, obtained an API token and retrieved CMS assets and inventory without a second sign-in.</p><a class="case-read-link" href="https://docs.unity3d.com/2022.2/Documentation/Manual/UnityasaLibrary-iOS.html" target="_blank" rel="noopener noreferrer">Unity as a Library reference</a></article>
+    <article class="contribution-card"><h4>Avatar wearables from existing content</h4><p>We reused the CMS rather than bundle every asset with the client. Existing AR/store models had inconsistent scales and were not always modeled to fit a wearable character. With one shared avatar, we manually fitted each item once and stored its placement metadata in its CMS record, following the existing AR asset workflow. This avoided a full art-library conversion for the prototype.</p></article>
+    <article class="contribution-card"><h4>Build &amp; release integration</h4><p>I was responsible for deciding how Unity builds would reach the iOS team’s weekly release cycle. Initially, I handed each export to the iOS engineers manually. To reduce that dependency, we used GameCI’s Docker images to build Unity as part of the release workflow rather than relying on manual export handoffs.</p><a class="case-read-link" href="https://github.com/game-ci/docker" target="_blank" rel="noopener noreferrer">GameCI Docker reference</a></article>
   </div>
 </section>
 <section class="case-block" aria-labelledby="workflow">
@@ -66,33 +55,46 @@
         <div class="octi-app-flow">
           <div class="octi-arch-node octi-native"><strong>Native iOS app</strong><span>Social tab · account · inventory</span><div class="octi-mini-ui" aria-hidden="true"><i></i><i></i><i></i><b>Play</b></div></div>
           <div class="octi-bridge"><span>Launch + ID/auth token</span><b aria-hidden="true">→</b><small>Unity as a Library</small></div>
-          <div class="octi-arch-node octi-game"><strong>Embedded Unity client</strong><span>3D world · wearable avatar items · Mirror</span><svg aria-hidden="true" viewBox="0 0 96 44"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m48 2 27 13v15L48 43 21 30V15L48 2zm0 25L21 15m27 12 27-12M48 27v16"/><circle cx="12" cy="24" r="4" fill="currentColor"/><circle cx="84" cy="24" r="4" fill="currentColor"/></svg></div>
+          <div class="octi-arch-node octi-game"><strong>Embedded Unity client</strong><span>Unity-side bridge · avatar wearables · Mirror</span><svg aria-hidden="true" viewBox="0 0 96 44"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m48 2 27 13v15L48 43 21 30V15L48 2zm0 25L21 15m27 12 27-12M48 27v16"/><circle cx="12" cy="24" r="4" fill="currentColor"/><circle cx="84" cy="24" r="4" fill="currentColor"/></svg></div>
         </div>
       </div>
       <div class="octi-services">
         <div><div class="octi-service-arrow">↕ <span>API token</span></div><div class="octi-arch-node"><strong>Existing REST API</strong><span>Obtain API token using user ID/auth token; access player inventory</span></div></div>
-        <div><div class="octi-service-arrow">↓ <span>Dynamic content</span></div><div class="octi-arch-node"><strong>Existing CMS</strong><span>Authenticated requests for existing AR and store assets</span></div></div>
-        <div><div class="octi-service-arrow">↕ <span>Mirror networking</span></div><div class="octi-arch-node"><strong>Single Lightsail VM</strong><span>Direct client connections · lobby · game state</span></div></div>
+        <div><div class="octi-service-arrow">↓ <span>Dynamic content</span></div><div class="octi-arch-node"><strong>Existing CMS</strong><span>Existing AR/store assets · per-item placement metadata</span></div></div>
+        <div><div class="octi-service-arrow">↕ <span>Mirror networking</span></div><div class="octi-arch-node"><strong>Single Lightsail VM</strong><span>Direct connections · lobby · 12-device playtest</span></div></div>
       </div>
     </div>
     <p class="diagram-note">Validated authentication path: iOS user ID + auth token → Unity → API token → CMS assets and user inventory. The game-server path was tested on a single VM, not a distributed matchmaking system.</p>
   </figure>
 </section>
+<section class="case-outcome" aria-labelledby="outcome">
+  <p class="case-eyebrow">Validated on real devices</p><h3 id="outcome">12 players, one multiplayer server</h3>
+  <p>I led the team building the Mirror multiplayer prototype. In our largest manual playtest, 12 players used their own devices to connect to the game hosted on a single AWS Lightsail VM. This demonstrated the in-app launch and network connection flow on real devices, alongside the authenticated content and inventory integration. It was a functional playtest, not a load or scalability benchmark.</p>
+</section>
 <section class="case-block" aria-labelledby="tradeoffs">
-  <h3 id="tradeoffs">The engineering tradeoffs</h3>
+  <h3 id="tradeoffs">Tradeoffs and lessons</h3>
   <div class="octi-tradeoffs">
-    <article><p class="octi-status">Mitigated</p><h4>App size</h4><p>Embedding Unity increased the binary size. We accepted that cost for a client-side runtime and limited additional bundled assets by dynamically loading content from the existing CMS.</p></article>
-    <article><p class="octi-status octi-status-open">Open problem</p><h4>Transition time</h4><p>The team achieved a working button-to-Unity launch flow, but had not solved the loading delay between the native and game stacks before the prototype ended.</p></article>
-    <article><p class="octi-status octi-status-open">Designed, not completed</p><h4>Backend &amp; scale</h4><p>We scoped extensions to the shared API and AWS services for game state, analytics, marketing and player profiles. The game-server proof of concept used one Lightsail VM, so there was no automatic lobby allocation or matchmaking.</p></article>
+    <article><p class="octi-status">Prototype decision</p><h4>Runtime size &amp; launch time</h4><p>We accepted the cost of embedding Unity and reduced bundled content through dynamic asset loading. The launch path worked, but transition latency remained unresolved.</p></article>
+    <article><p class="octi-status">Prototype decision</p><h4>Wearable authoring</h4><p>Per-item fitting was practical for one avatar and an existing catalog. For a larger catalog, I would define standardized asset scale and pivots, skeletal attachment points and import validation, with offsets for exceptional assets.</p></article>
+    <article><p class="octi-status octi-status-open">Retrospective</p><h4>Repeatable multiplayer tests</h4><p>Our tests were manual. I would add automated gameplay tests and scripted clients that join, act and disconnect to complement device playtests and measure behavior under repeatable conditions.</p></article>
   </div>
 </section>
-<section class="case-outcome" aria-labelledby="outcome">
-  <p class="case-eyebrow">Prototype outcome</p><h3 id="outcome">What we validated</h3>
-  <p>Native iOS could launch an embedded Unity experience, and multiple phones could join one Mirror lobby against an AWS-hosted server. We carried the existing content concept into avatar wearables and successfully used the native app’s user identity and authentication token to retrieve CMS assets and the user’s inventory. The remaining work was transition performance and production-scale networking.</p>
-</section>
+
 <section class="case-block" aria-labelledby="next-step">
-  <h3 id="next-step">What we planned next</h3>
-  <div class="octi-roadmap"><p>Move from one manually managed VM to an AWS GameLift-backed system that could provision server capacity, place players in available lobbies and scale with demand.</p><div class="octi-roadmap-flow"><span>Players in queue</span><b aria-hidden="true">→</b><span>Lobby placement</span><b aria-hidden="true">→</b><span>Available game-server instances</span></div><p class="octi-small">Proposed architecture only — matchmaking and GameLift deployment were not built.</p></div>
+  <h3 id="next-step">What was next</h3>
+  <div class="octi-roadmap"><p>We planned to extend the shared backend for player profiles, game data and analytics, and evaluate AWS GameLift for server allocation and matchmaking. Neither automatic matchmaking nor GameLift deployment was implemented.</p></div>
+</section>
+<section class="case-block" aria-labelledby="octi-journey">
+  <h3 id="octi-journey">The intended user journey</h3>
+  <figure class="octi-journey">
+    <div class="octi-journey-grid">
+      <article><div class="octi-journey-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="11" y="4" width="26" height="40" rx="5"/><path d="M16 10h16v24H16z"/><path d="m21 17 8 5-8 5z"/></svg></div><p class="octi-step-label">Create</p><h4>AR videos</h4><p>Engage with content and earn points.</p></article>
+      <article><div class="octi-journey-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M7 17h34v25H7zM5 10h38v8H5zM24 10v32"/><path d="M24 10c-8 0-13-3-10-7 3-3 8 1 10 7 2-6 7-10 10-7 3 4-2 7-10 7z"/></svg></div><p class="octi-step-label">Own &amp; trade</p><h4>Personal inventory</h4><p>Collect items across the existing app.</p></article>
+      <article><div class="octi-journey-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="7" y="5" width="34" height="38" rx="5"/><path d="M12 15h24M12 23h11v13H12zM27 23h9v13h-9zM12 10h5"/></svg></div><p class="octi-step-label">Discover</p><h4>Social tab</h4><p>Choose a game, world or shared space.</p></article>
+      <article><div class="octi-journey-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="15" cy="11" r="6"/><circle cx="34" cy="11" r="6"/><path d="M4 37v-9c0-7 6-10 11-10s11 3 11 10v9M25 37v-9c0-7 4-10 9-10s10 3 10 10v9M10 42h30"/></svg></div><p class="octi-step-label">Play together</p><h4>Unity world</h4><p>Meet players and equip existing items.</p></article>
+    </div>
+    <figcaption>Product concept illustration, not screenshots of a released feature. The first prototype focused on multiplayer gameplay and avatar wearables.</figcaption>
+  </figure>
 </section>
 <section class="case-block" aria-labelledby="gallery"><h3 id="gallery">Project media</h3><p class="case-gallery-note">Existing footage and imagery from the portfolio.</p><div class="case-gallery"><figure class="case-media"><video controls playsinline preload="metadata" src="Ultraviolet/RPReplay_Final1653077002.mp4" aria-label="Mobile interaction footage"></video><figcaption>Mobile interaction footage</figcaption></figure></div></section>
 <div class="case-more"><a href="index.html#selected-work" class="portfolio-action">All professional work</a><a href="case-evara.html" class="portfolio-action portfolio-action-primary">Next: Evara VR</a></div>
