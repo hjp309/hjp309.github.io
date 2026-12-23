@@ -52,7 +52,7 @@
   <h3 id="contributions">My contributions</h3>
   <div class="contribution-grid octi-contributions">
     <article class="contribution-card"><h4>Native integration</h4><p>Integrated the Unity runtime into the existing Xcode app using Unity as a Library. A button in the iOS app launched the experience, and native code called Unity scripts through the native-to-managed message bridge (UnitySendMessage). I also integrated Unity into the existing iOS-oriented Docker build pipeline.</p><a class="case-read-link" href="https://docs.unity3d.com/2022.2/Documentation/Manual/UnityasaLibrary-iOS.html" target="_blank" rel="noopener noreferrer">Unity as a Library reference</a></article>
-    <article class="contribution-card"><h4>Content reuse &amp; identity</h4><p>Extended the existing item system into wearables for player avatars. To avoid bundling all content with the Unity runtime, we dynamically loaded assets using the CMS already powering the AR camera and in-app store. The Unity experience was designed to use the same account and backend as the iOS app.</p></article>
+    <article class="contribution-card"><h4>Content reuse &amp; identity</h4><p>Extended the existing item system into wearables for player avatars. To avoid bundling all content with the Unity runtime, we dynamically loaded assets using the CMS already powering the AR camera and in-app store. We passed the existing user ID and authentication token from the native iOS app into Unity. Using those credentials, Unity obtained the API token used to retrieve CMS assets and access the user's inventory. This connected the prototype to the signed-in user's existing content.</p></article>
     <article class="contribution-card"><h4>Multiplayer proof of concept</h4><p>Led a small Unity team building a Mirror multiplayer game. We deployed a single game-server VM on AWS Lightsail, then tested the flow on multiple phones: launch the app, enter Unity, connect to our server, wait in the lobby, and start when enough players had joined.</p></article>
   </div>
 </section>
@@ -65,17 +65,17 @@
         <div class="octi-arch-label">ONE IOS APP &nbsp;·&nbsp; XCODE</div>
         <div class="octi-app-flow">
           <div class="octi-arch-node octi-native"><strong>Native iOS app</strong><span>Social tab · account · inventory</span><div class="octi-mini-ui" aria-hidden="true"><i></i><i></i><i></i><b>Play</b></div></div>
-          <div class="octi-bridge"><span>Launch + messages</span><b aria-hidden="true">→</b><small>Unity as a Library</small></div>
+          <div class="octi-bridge"><span>Launch + ID/auth token</span><b aria-hidden="true">→</b><small>Unity as a Library</small></div>
           <div class="octi-arch-node octi-game"><strong>Embedded Unity client</strong><span>3D world · wearable avatar items · Mirror</span><svg aria-hidden="true" viewBox="0 0 96 44"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m48 2 27 13v15L48 43 21 30V15L48 2zm0 25L21 15m27 12 27-12M48 27v16"/><circle cx="12" cy="24" r="4" fill="currentColor"/><circle cx="84" cy="24" r="4" fill="currentColor"/></svg></div>
         </div>
       </div>
       <div class="octi-services">
-        <div><div class="octi-service-arrow">↕ <span>Shared account</span></div><div class="octi-arch-node"><strong>Existing REST API</strong><span>Shared identity and profile integration</span></div></div>
-        <div><div class="octi-service-arrow">↓ <span>Dynamic content</span></div><div class="octi-arch-node"><strong>Existing CMS</strong><span>Assets reused from AR and the in-app store</span></div></div>
+        <div><div class="octi-service-arrow">↕ <span>API token</span></div><div class="octi-arch-node"><strong>Existing REST API</strong><span>Obtain API token using user ID/auth token; access player inventory</span></div></div>
+        <div><div class="octi-service-arrow">↓ <span>Dynamic content</span></div><div class="octi-arch-node"><strong>Existing CMS</strong><span>Authenticated requests for existing AR and store assets</span></div></div>
         <div><div class="octi-service-arrow">↕ <span>Mirror networking</span></div><div class="octi-arch-node"><strong>Single Lightsail VM</strong><span>Direct client connections · lobby · game state</span></div></div>
       </div>
     </div>
-    <p class="diagram-note">Simplified functional map of the prototype and existing services. The game-server path was tested on a single VM, not a distributed matchmaking system.</p>
+    <p class="diagram-note">Validated authentication path: iOS user ID + auth token → Unity → API token → CMS assets and user inventory. The game-server path was tested on a single VM, not a distributed matchmaking system.</p>
   </figure>
 </section>
 <section class="case-block" aria-labelledby="tradeoffs">
@@ -88,7 +88,7 @@
 </section>
 <section class="case-outcome" aria-labelledby="outcome">
   <p class="case-eyebrow">Prototype outcome</p><h3 id="outcome">What we validated</h3>
-  <p>Native iOS could launch an embedded Unity experience, and multiple phones could join one Mirror lobby against an AWS-hosted server. We carried the existing content concept into avatar wearables and demonstrated a playable extension of the native app. The remaining work was transition performance and production-scale networking.</p>
+  <p>Native iOS could launch an embedded Unity experience, and multiple phones could join one Mirror lobby against an AWS-hosted server. We carried the existing content concept into avatar wearables and successfully used the native app’s user identity and authentication token to retrieve CMS assets and the user’s inventory. The remaining work was transition performance and production-scale networking.</p>
 </section>
 <section class="case-block" aria-labelledby="next-step">
   <h3 id="next-step">What we planned next</h3>
