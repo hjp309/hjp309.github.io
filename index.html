@@ -8,8 +8,9 @@
   <meta name="description" content="Howard Park builds interactive 3D experiences, XR interfaces, and tools with Unity and C#. See selected work from Octi, Evara VR, Meta, and FiveMics.">
   <link rel="stylesheet" href="stylesheet_main.css">
   <link rel="stylesheet" href="case-studies.css">
+  <link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body class="portfolio-home-page">
 
   <div class="header" id="top">
     <div class="name">
@@ -38,127 +39,94 @@
   </nav>
 
   <main class="portfolio portfolio-home" id="main-content">
-    <section class="portfolio-intro" aria-labelledby="intro-heading">
-      <p class="portfolio-kicker">Unity / C# / XR</p>
-      <h2 id="intro-heading">I build interactive 3D experiences and the tools behind them.</h2>
-      <p class="portfolio-intro-copy">My work spans social AR at Octi, motion-tracked installations at Evara VR, tools for Meta Horizon Worlds, and game backend development at FiveMics.</p>
-      <div class="portfolio-actions">
-        <a class="portfolio-action portfolio-action-primary" href="#selected-work">See selected work</a>
-        <a class="portfolio-action" href="Howard%20Park%20-%20Resume.pdf">View Resume (PDF)</a>
+    <section class="home-intro" aria-labelledby="intro-heading">
+      <div class="home-intro-copy">
+        <p class="home-kicker">Unity / C# Engineer</p>
+        <h2 id="intro-heading">I build games and interactive 3D experiences.</h2>
+        <p>Gameplay, multiplayer, XR, technical art, creative tools and game backend development.</p>
+      </div>
+      <div class="home-intro-actions">
+        <a class="portfolio-action portfolio-action-primary" href="Howard%20Park%20-%20Resume.pdf" target="_blank" rel="noopener noreferrer">View Resume (PDF) <span aria-hidden="true">↗</span></a>
+        <a class="home-jump" href="#selected-work" aria-label="Jump to selected professional work">See work <span aria-hidden="true">↓</span></a>
       </div>
     </section>
-
-    <h2 id="selected-work" class="portfolio-section-title">Selected professional work</h2>
-    <div class="projects-grid professional-grid">
-
-      <!-- ULTRAVIOLET -->
-      <section class="project" id="ultraviolet">
-        <div class="carousel" id="carousel-ultraviolet">
-          <div class="carousel-track">
-            <div class="carousel-slide"><video src="Ultraviolet/Octi Demo.mp4" poster="Ultraviolet/Octi_Screenshot.jpg" controls muted loop preload="metadata"></video></div>
-            <div class="carousel-slide"><video src="Ultraviolet/RPReplay_Final1653077002.mp4" controls muted loop preload="metadata"></video></div>
+    <section aria-labelledby="selected-work">
+      <h2 id="selected-work" class="portfolio-section-title">Selected professional work</h2>
+      <div class="home-work-grid">
+      <article class="work-card" id="ultraviolet">
+        <a class="work-card-main" href="case-octi.html" aria-labelledby="ultraviolet-title ultraviolet-action">
+          <div class="work-thumbnail work-thumbnail-pair"><img src="Ultraviolet/Octi-Gameplay-Poster.jpg" alt="Multiplayer orb-collection prototype" width="540" height="1168"><img src="Ultraviolet/Octi-Environment-Poster.jpg" alt="Avatar in the prototype environment" width="540" height="1168"></div>
+          <div class="work-card-copy">
+            <p class="work-discipline">Social AR · Multiplayer</p>
+            <h3 id="ultraviolet-title">Octi / Ultraviolet</h3>
+            <p class="work-role">Unity Lead / Network Engineer</p>
+            <p class="work-summary">Embedded Unity multiplayer in a native iOS social app and validated the prototype in a 12-player playtest on real devices.</p>
+            <span id="ultraviolet-action" class="work-case-link">View case study <span aria-hidden="true">→</span></span>
           </div>
-          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
-          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
-          <div class="carousel-dots"></div>
-        </div>
-        <div class="project-info">
-          <h2 class="project-title"><a href="case-octi.html">Octi / Ultraviolet</a></h2>
-          <h3 class="project-role">Unity Lead / Network Engineer</h3>
-          <p class="project-discipline">Social AR &amp; multiplayer prototyping</p>
-          <p class="project-summary">Led an embedded Unity multiplayer prototype for Octi’s native iOS app, extending its existing AR content and inventory into a shared 3D world.</p>
-        <div class="case-card-actions"><a class="case-read-link" href="case-octi.html">View case study</a><a class="case-company-link" href="https://www.ultraviolet.club/" rel="noopener noreferrer" target="_blank">Company website</a></div>
-        </div>
-      </section>
-
-      <!-- AR WORLD -->
-      <section class="project" id="arworld">
-        <div class="carousel" id="carousel-arworld">
-          <div class="carousel-track">
-            <div class="carousel-slide"><video src="ARWorld/ARWorldDemo.mp4" poster="ARWorld/ARWorldBanner.png" controls muted loop preload="metadata"></video></div>
-            <div class="carousel-slide"><iframe src="https://www.youtube.com/embed/hNHSdoVNObk" title="Evara VR installation demo" loading="lazy" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>
+        </a>
+        <div class="work-card-footer"><a href="https://www.ultraviolet.club/" target="_blank" rel="noopener noreferrer" aria-label="Octi / Ultraviolet company website">Company website <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="work-card" id="arworld">
+        <a class="work-card-main" href="case-evara.html" aria-labelledby="arworld-title arworld-action">
+          <div class="work-thumbnail"><img src="ARWorld/ARWorldBanner.png" alt="Four examples of Evara’s mobile AR interactions" width="1544" height="721"></div>
+          <div class="work-card-copy">
+            <p class="work-discipline">XR · Motion tracking</p>
+            <h3 id="arworld-title">Evara VR</h3>
+            <p class="work-role">AR Unity Developer</p>
+            <p class="work-summary">Developed Kinect-driven interactive installations and mobile ARKit experiences with facial tracking and spatial placement.</p>
+            <span id="arworld-action" class="work-case-link">View case study <span aria-hidden="true">→</span></span>
           </div>
-          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
-          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
-          <div class="carousel-dots"></div>
-        </div>
-        <div class="project-info">
-          <h2 class="project-title"><a href="case-evara.html">Evara VR</a></h2>
-          <h3 class="project-role">AR Unity Developer</h3>
-          <p class="project-discipline">Public XR installations</p>
-          <p class="project-summary">Built Unity experiences using face and body tracking, including a motion-controlled game with interactive floor projection.</p>
-        <div class="case-card-actions"><a class="case-read-link" href="case-evara.html">View case study</a><a class="case-company-link" href="https://www.virtualrealitymarketing.com/company/evara-vr/" rel="noopener noreferrer" target="_blank">Company website</a></div>
-        </div>
-      </section>
-
-      <!-- META -->
-      <section class="project" id="meta-horizon-worlds">
-        <div class="carousel" id="carousel-meta">
-          <div class="carousel-track">
-            <div class="carousel-slide"><video src="Meta/Portal Recording 2.mp4" poster="Meta/Horizon Worlds Portal.webp" controls muted loop preload="metadata"></video></div>
-            <div class="carousel-slide"><video src="Meta/Portal Recording.mp4" controls muted loop preload="metadata"></video></div>
-            <div class="carousel-slide"><img src="Meta/Horizon Worlds Portal.webp" alt="Horizon Worlds Portal VFX"></div>
-            <div class="carousel-slide"><img src="Meta/Portal2.jpg" alt="Horizon Worlds Portal 2"></div>
+        </a>
+        <div class="work-card-footer"><a href="https://www.virtualrealitymarketing.com/company/evara-vr/" target="_blank" rel="noopener noreferrer" aria-label="Evara VR company website">Company website <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="work-card" id="meta-horizon-worlds">
+        <a class="work-card-main" href="case-meta.html" aria-labelledby="meta-horizon-worlds-title meta-horizon-worlds-action">
+          <div class="work-thumbnail work-thumbnail-meta"><img src="Meta/Horizon Worlds Portal.webp" alt="Horizon Worlds portal visual effect" width="1054" height="1141"></div>
+          <div class="work-card-copy">
+            <p class="work-discipline">Tools · Real-time visuals</p>
+            <h3 id="meta-horizon-worlds-title">Meta Horizon Worlds</h3>
+            <p class="work-role">Technical Artist</p>
+            <p class="work-summary">Built a Unity audio-testing sandbox, wrote shaders and supported seasonal content for Horizon Worlds.</p>
+            <span id="meta-horizon-worlds-action" class="work-case-link">View case study <span aria-hidden="true">→</span></span>
           </div>
-          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
-          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
-          <div class="carousel-dots"></div>
-        </div>
-        <div class="project-info">
-          <h2 class="project-title"><a href="case-meta.html">Meta Horizon Worlds</a></h2>
-          <h3 class="project-role">Technical Artist</h3>
-          <p class="project-discipline">Unity tools &amp; real-time visuals</p>
-          <p class="project-summary">Built a Unity sandbox for audio engineers to test ambient and avatar sounds. Wrote shaders and supported seasonal content for Horizon Worlds.</p>
-        <div class="case-card-actions"><a class="case-read-link" href="case-meta.html">View case study</a><a class="case-company-link" href="https://horizon.meta.com/" rel="noopener noreferrer" target="_blank">Company website</a></div>
-        </div>
-      </section>
-
-      <!-- FIVEMICS -->
-      <section class="project" id="fivemics">
-        <div class="carousel" id="carousel-fivemics">
-          <div class="carousel-track">
-            <div class="carousel-slide"><img src="FiveMics/1.jpg" alt="FiveMics screenshot 1"></div>
-            <div class="carousel-slide"><img src="FiveMics/2.jpg" alt="FiveMics screenshot 2"></div>
-            <div class="carousel-slide"><img src="FiveMics/3.jpg" alt="FiveMics screenshot 3"></div>
-            <div class="carousel-slide"><img src="FiveMics/4.jpg" alt="FiveMics screenshot 4"></div>
+        </a>
+        <div class="work-card-footer"><a href="https://horizon.meta.com/" target="_blank" rel="noopener noreferrer" aria-label="Meta Horizon Worlds company website">Company website <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="work-card" id="fivemics">
+        <a class="work-card-main" href="case-fivemics.html" aria-labelledby="fivemics-title fivemics-action">
+          <div class="work-thumbnail work-thumbnail-trio"><img src="FiveMics/1.jpg" alt="FiveMics title screen" width="1170" height="2532" loading="lazy"><img src="FiveMics/2.jpg" alt="Starter deck selection" width="1170" height="2532" loading="lazy"><img src="FiveMics/3.jpg" alt="Player profile setup" width="1170" height="2532" loading="lazy"></div>
+          <div class="work-card-copy">
+            <p class="work-discipline">Game backend · Player accounts</p>
+            <h3 id="fivemics-title">FiveMics</h3>
+            <p class="work-role">Network Engineer</p>
+            <p class="work-summary">Developed AWS APIs for authentication, registration and player profiles in a digital card game.</p>
+            <span id="fivemics-action" class="work-case-link">View case study <span aria-hidden="true">→</span></span>
           </div>
-          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
-          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
-          <div class="carousel-dots"></div>
-        </div>
-        <div class="project-info">
-          <h2 class="project-title"><a href="case-fivemics.html">FiveMics</a></h2>
-          <h3 class="project-role">Network Engineer</h3>
-          <p class="project-discipline">Multiplayer backend &amp; player accounts</p>
-          <p class="project-summary">Built AWS APIs for registration, sign-in, and player profiles. Worked with designers to integrate onboarding into the Unity client.</p>
-        <div class="case-card-actions"><a class="case-read-link" href="case-fivemics.html">View case study</a><a class="case-company-link" href="https://fivemics.io/" rel="noopener noreferrer" target="_blank">Company website</a></div>
-        </div>
-      </section>
-
-      <!-- TANDON -->
-      <section class="project" id="tandononline">
-        <div class="carousel" id="carousel-tandon">
-          <div class="carousel-track">
-            <div class="carousel-slide"><video src="TandonOnline/CraneGameDemo.mp4" poster="TandonOnline/TandonOnline.jpg" controls muted loop preload="metadata"></video></div>
-            <div class="carousel-slide"><video src="TandonOnline/CraneGameInitialPrototype.mp4" controls muted loop preload="metadata"></video></div>
-            <div class="carousel-slide"><video src="TandonOnline/CraneGamePrototype2.mp4" controls muted loop preload="metadata"></video></div>
+        </a>
+        <div class="work-card-footer"><a href="https://fivemics.io/" target="_blank" rel="noopener noreferrer" aria-label="FiveMics company website">Company website <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="work-card" id="tandononline">
+        <a class="work-card-main" href="case-nyu-tandon.html" aria-labelledby="tandononline-title tandononline-action">
+          <div class="work-thumbnail"><img src="TandonOnline/Crane-Gameplay-Poster.jpg" alt="Actual Crane Game footage showing a player stacking blocks" width="900" height="506" loading="lazy"></div>
+          <div class="work-card-copy">
+            <p class="work-discipline">Multiplayer · Interactive learning</p>
+            <h3 id="tandononline-title">NYU Tandon Online</h3>
+            <p class="work-role">Solo Developer</p>
+            <p class="work-summary">Built a four-player crane and block-stacking game to teach organizational behavior.</p>
+            <span id="tandononline-action" class="work-case-link">View case study <span aria-hidden="true">→</span></span>
           </div>
-          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
-          <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">&#8250;</button>
-          <div class="carousel-dots"></div>
-        </div>
-        <div class="project-info">
-          <h2 class="project-title"><a href="case-nyu-tandon.html">NYU Tandon Online</a></h2>
-          <h3 class="project-role">Solo Developer</h3>
-          <p class="project-discipline">Interactive learning</p>
-          <p class="project-summary">Built a four-player block-stacking game to teach organizational behavior.</p>
-        <div class="case-card-actions"><a class="case-read-link" href="case-nyu-tandon.html">View case study</a><a class="case-company-link" href="https://engineering.nyu.edu/academics/programs/digital-learning/online-degree-programs" rel="noopener noreferrer" target="_blank">Company website</a></div>
-        </div>
-      </section>
-
-    </div>
+        </a>
+        <div class="work-card-footer"><a href="https://engineering.nyu.edu/academics/programs/digital-learning/online-degree-programs" target="_blank" rel="noopener noreferrer" aria-label="NYU Tandon Online website">Organization website <span aria-hidden="true">↗</span></a></div>
+      </article>
+        <aside class="home-more">
+          <p class="home-kicker">Beyond professional work</p>
+          <h3>Personal projects</h3>
+          <p>Game prototypes, creative experiments and independent development.</p>
+          <a class="portfolio-action" href="personal-projects.html">Browse personal projects <span aria-hidden="true">→</span></a>
+          <a class="home-about-link" href="about-me.html">About me <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
   </main>
-
-  <script src="js/carousel.js"></script>
 </body>
 </html>
