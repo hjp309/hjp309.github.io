@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Octi / Ultraviolet | Howard Park</title><meta name="description" content="Embedded a Unity multiplayer prototype in Octi’s native iOS app, integrating account identity, CMS assets, avatar wearables and a 12-device playtest."><link rel="stylesheet" href="stylesheet_main.css"><link rel="stylesheet" href="case-studies.css"><link rel="stylesheet" href="octi-case.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Octi / Ultraviolet | Howard Park</title><meta name="description" content="Embedded a Unity multiplayer prototype in Octi’s native iOS app with native session validation, server-authoritative scoring and a 12-player real-device test."><link rel="stylesheet" href="stylesheet_main.css"><link rel="stylesheet" href="case-studies.css"><link rel="stylesheet" href="octi-case.css"></head>
 <body class="case-page" style="--case-accent:#694794;--case-tint:#eee9f6">
 <div class="header" id="top">
     <div class="name">
@@ -29,7 +29,7 @@
 <main class="case-shell">
 <a class="case-back" href="index.html#selected-work">Back to selected work</a>
 <section class="case-hero" aria-labelledby="case-title">
-<div class="case-hero-copy"><p class="case-eyebrow">Octi / Ultraviolet · Social AR &amp; multiplayer</p><h2 id="case-title">Embedding Unity multiplayer in a native iOS app</h2><p class="case-role">Unity Lead / Network Engineer <span>·</span> 2021–2022</p><p class="case-summary">I led a small Unity team and owned the Unity-side integration of an in-app multiplayer prototype, connecting native account identity, existing digital inventory and an AWS-hosted game server.</p><a class="case-company-link" href="https://www.ultraviolet.club/" target="_blank" rel="noopener noreferrer">Company website</a></div>
+<div class="case-hero-copy"><p class="case-eyebrow">Octi / Ultraviolet · Social AR &amp; multiplayer</p><h2 id="case-title">Embedding Unity multiplayer in a native iOS app</h2><p class="case-role">Unity Lead / Network Engineer <span>·</span> 2021–2022</p><p class="case-summary">I led a small Unity team building an embedded multiplayer game for Octi’s native iOS app, connecting the existing account and inventory to server-authoritative gameplay. We validated the prototype in a 12-player, real-device playtest.</p><a class="case-company-link" href="https://www.ultraviolet.club/" target="_blank" rel="noopener noreferrer">Company website</a></div>
 <figure class="case-media case-media-feature"><video controls playsinline preload="metadata" src="Ultraviolet/Octi Demo.mp4" poster="Ultraviolet/Octi_Screenshot.jpg" aria-label="Octi demonstration from my portfolio"></video><figcaption>Octi demonstration from my portfolio</figcaption></figure>
 </section>
 <section class="case-problem" aria-labelledby="case-problem">
@@ -40,9 +40,9 @@
 <section class="case-block" aria-labelledby="contributions">
   <h3 id="contributions">My engineering contributions</h3>
   <div class="contribution-grid octi-contributions">
-    <article class="contribution-card"><h4>Unity-to-iOS integration</h4><p>I partnered with an iOS engineer to define what data crossed the native/Unity boundary and implemented the Unity side. Using Unity as a Library and UnitySendMessage, the prototype received the signed-in user’s ID and auth token, obtained an API token and retrieved CMS assets and inventory without a second sign-in.</p><a class="case-read-link" href="https://docs.unity3d.com/2022.2/Documentation/Manual/UnityasaLibrary-iOS.html" target="_blank" rel="noopener noreferrer">Unity as a Library reference</a></article>
-    <article class="contribution-card"><h4>Avatar wearables from existing content</h4><p>We reused the CMS rather than bundle every asset with the client. Existing AR/store models had inconsistent scales and were not always modeled to fit a wearable character. With one shared avatar, we manually fitted each item once and stored its placement metadata in its CMS record, following the existing AR asset workflow. This avoided a full art-library conversion for the prototype.</p></article>
-    <article class="contribution-card"><h4>Build &amp; release integration</h4><p>I was responsible for deciding how Unity builds would reach the iOS team’s weekly release cycle. Initially, I handed each export to the iOS engineers manually. To reduce that dependency, we used GameCI’s Docker images to build Unity as part of the release workflow rather than relying on manual export handoffs.</p><a class="case-read-link" href="https://github.com/game-ci/docker" target="_blank" rel="noopener noreferrer">GameCI Docker reference</a></article>
+    <article class="contribution-card"><h4>Native session integration</h4><p>I partnered with an iOS engineer who owned native authentication and implemented the Unity side of the bridge. Unity used the existing session to access the app’s API, profile and inventory. Before joining the game server, I added a validation step to check the account identity and profile availability; if validation failed, the player returned to iOS with an error.</p><a class="case-read-link" href="https://docs.unity3d.com/2022.2/Documentation/Manual/UnityasaLibrary-iOS.html" target="_blank" rel="noopener noreferrer">Unity as a Library reference</a></article>
+    <article class="contribution-card"><h4>Server-authoritative scoring</h4><p>I developed the server-side game manager for a multiplayer orb-collection game using Mirror. The server tracked match state and evaluated collected orbs per player, synchronizing the live leaderboard as the match progressed. The prototype used a single AWS Lightsail server and a lobby that waited for enough players to join.</p></article>
+    <article class="contribution-card"><h4>Mobile performance by design</h4><p>We intentionally chose simple gameplay with minimal physics, lightweight environment geometry and baked lighting. Real-time lights were reserved for avatars. We used Shader Graph materials targeting iOS Metal and iterated on avatar geometry and animation costs to maintain headroom above the intended frame rate.</p></article>
   </div>
 </section>
 <section class="case-block" aria-labelledby="workflow">
@@ -53,36 +53,44 @@
       <div class="octi-app-frame">
         <div class="octi-arch-label">ONE IOS APP &nbsp;·&nbsp; XCODE</div>
         <div class="octi-app-flow">
-          <div class="octi-arch-node octi-native"><strong>Native iOS app</strong><span>Social tab · account · inventory</span><div class="octi-mini-ui" aria-hidden="true"><i></i><i></i><i></i><b>Play</b></div></div>
+          <div class="octi-arch-node octi-native"><strong>Native iOS app</strong><span>Social tab · authentication lifecycle</span><div class="octi-mini-ui" aria-hidden="true"><i></i><i></i><i></i><b>Play</b></div></div>
           <div class="octi-bridge"><span>Launch + ID/auth token</span><b aria-hidden="true">→</b><small>Unity as a Library</small></div>
-          <div class="octi-arch-node octi-game"><strong>Embedded Unity client</strong><span>Unity-side bridge · avatar wearables · Mirror</span><svg aria-hidden="true" viewBox="0 0 96 44"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m48 2 27 13v15L48 43 21 30V15L48 2zm0 25L21 15m27 12 27-12M48 27v16"/><circle cx="12" cy="24" r="4" fill="currentColor"/><circle cx="84" cy="24" r="4" fill="currentColor"/></svg></div>
+          <div class="octi-arch-node octi-game"><strong>Embedded Unity client</strong><span>Validate identity &amp; profile before joining · avatar wearables</span><svg aria-hidden="true" viewBox="0 0 96 44"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m48 2 27 13v15L48 43 21 30V15L48 2zm0 25L21 15m27 12 27-12M48 27v16"/><circle cx="12" cy="24" r="4" fill="currentColor"/><circle cx="84" cy="24" r="4" fill="currentColor"/></svg></div>
         </div>
       </div>
       <div class="octi-services">
-        <div><div class="octi-service-arrow">↕ <span>API token</span></div><div class="octi-arch-node"><strong>Existing REST API</strong><span>Obtain API token using user ID/auth token; access player inventory</span></div></div>
-        <div><div class="octi-service-arrow">↓ <span>Dynamic content</span></div><div class="octi-arch-node"><strong>Existing CMS</strong><span>Existing AR/store assets · per-item placement metadata</span></div></div>
-        <div><div class="octi-service-arrow">↕ <span>Mirror networking</span></div><div class="octi-arch-node"><strong>Single Lightsail VM</strong><span>Direct connections · lobby · 12-device playtest</span></div></div>
+        <div><div class="octi-service-arrow">↕ <span>API token</span></div><div class="octi-arch-node"><strong>Existing REST API</strong><span>API token · verify identity · fetch profile and inventory</span></div></div>
+        <div><div class="octi-service-arrow">↓ <span>Dynamic content</span></div><div class="octi-arch-node"><strong>Existing CMS</strong><span>Reuse AR/store assets and shared avatar attachment offsets</span></div></div>
+        <div><div class="octi-service-arrow">↕ <span>Mirror networking</span></div><div class="octi-arch-node"><strong>Single Lightsail VM</strong><span>Lobby · authoritative match state and scoring · leaderboard updates</span></div></div>
       </div>
     </div>
-    <p class="diagram-note">Validated authentication path: iOS user ID + auth token → Unity → API token → CMS assets and user inventory. The game-server path was tested on a single VM, not a distributed matchmaking system.</p>
+    <p class="diagram-note">The native app owned the session lifecycle. Unity obtained API access, checked identity and profile availability, and attempted a Mirror connection only after validation. The game server owned scoring and match state; clients displayed live leaderboard updates.</p>
   </figure>
 </section>
 <section class="case-outcome" aria-labelledby="outcome">
   <p class="case-eyebrow">Validated on real devices</p><h3 id="outcome">12 players, one multiplayer server</h3>
-  <p>I led the team building the Mirror multiplayer prototype. In our largest manual playtest, 12 players used their own devices to connect to the game hosted on a single AWS Lightsail VM. This demonstrated the in-app launch and network connection flow on real devices, alongside the authenticated content and inventory integration. It was a functional playtest, not a load or scalability benchmark.</p>
+  <p>Our largest manual playtest brought 12 players on their own devices into the game, hosted on a single AWS Lightsail VM. The prototype demonstrated a native-to-Unity launch, account integration, a shared multiplayer session and server-managed scoring. The playtest was functional validation, not a load or scalability benchmark.</p>
+</section>
+<section class="case-block" aria-labelledby="release-workflow">
+  <h3 id="release-workflow">Reducing release handoffs</h3>
+  <div class="octi-roadmap">
+    <p>I owned the Unity build handoff for the iOS team’s weekly release cycle. We initially transferred Unity exports manually. I worked on automating the export using GameCI, with project checkout and Unity asset caching separated from the editor environment. The native team remained responsible for the final Xcode integration and build.</p>
+    <div class="octi-roadmap-flow"><span>Unity source checkout</span><b aria-hidden="true">→</b><span>GameCI Unity export</span><b aria-hidden="true">→</b><span>iOS Xcode integration</span></div>
+    <p class="octi-small">Build approach explored during the prototype; the full production release pipeline was not verified. <a href="https://github.com/game-ci/docker" target="_blank" rel="noopener noreferrer">GameCI Docker reference</a></p>
+  </div>
 </section>
 <section class="case-block" aria-labelledby="tradeoffs">
   <h3 id="tradeoffs">Tradeoffs and lessons</h3>
   <div class="octi-tradeoffs">
-    <article><p class="octi-status">Prototype decision</p><h4>Runtime size &amp; launch time</h4><p>We accepted the cost of embedding Unity and reduced bundled content through dynamic asset loading. The launch path worked, but transition latency remained unresolved.</p></article>
-    <article><p class="octi-status">Prototype decision</p><h4>Wearable authoring</h4><p>Per-item fitting was practical for one avatar and an existing catalog. For a larger catalog, I would define standardized asset scale and pivots, skeletal attachment points and import validation, with offsets for exceptional assets.</p></article>
-    <article><p class="octi-status octi-status-open">Retrospective</p><h4>Repeatable multiplayer tests</h4><p>Our tests were manual. I would add automated gameplay tests and scripted clients that join, act and disconnect to complement device playtests and measure behavior under repeatable conditions.</p></article>
+    <article><p class="octi-status">Prototype decision</p><h4>App size &amp; content reuse</h4><p>We accepted Unity’s runtime overhead and limited bundled content by loading existing CMS assets dynamically. Items could be fitted to a shared avatar using common attachment references and per-item offsets. Launch latency remained open.</p></article>
+    <article><p class="octi-status octi-status-open">Retrospective</p><h4>Performance measurement</h4><p>We iterated using the profiler and targeted frame-rate headroom. I would establish repeatable tests on supported phones and measure CPU and GPU frame times, avatar complexity and sustained performance independently.</p></article>
+    <article><p class="octi-status octi-status-open">Retrospective</p><h4>Repeatable multiplayer tests</h4><p>Our tests were manual. I would test game-state transitions and scoring independently, then use scripted clients to exercise joins, gameplay, disconnects and reconnects before scaling server capacity.</p></article>
   </div>
 </section>
 
 <section class="case-block" aria-labelledby="next-step">
   <h3 id="next-step">What was next</h3>
-  <div class="octi-roadmap"><p>We planned to extend the shared backend for player profiles, game data and analytics, and evaluate AWS GameLift for server allocation and matchmaking. Neither automatic matchmaking nor GameLift deployment was implemented.</p></div>
+  <div class="octi-roadmap"><p>We planned to extend the existing backend with game-specific player data and analytics, and evaluate AWS GameLift for server allocation and matchmaking. Neither automatic matchmaking nor GameLift deployment was implemented.</p></div>
 </section>
 <section class="case-block" aria-labelledby="octi-journey">
   <h3 id="octi-journey">The intended user journey</h3>
