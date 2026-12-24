@@ -28,3 +28,25 @@
 .octi-results p:not(.case-eyebrow)+p{margin-top:12px}
 .octi-more-media .case-gallery{max-width:660px}
 @media(max-width:740px){.octi-context{grid-template-columns:1fr;gap:18px}.octi-visual-context{max-width:480px;margin:auto}.octi-flow{grid-template-columns:1fr;gap:6px}.octi-flow-connector{transform:rotate(90deg);line-height:1}.octi-flow-footer{flex-direction:column;gap:10px}.octi-engineering{grid-template-columns:1fr;gap:0}.octi-proof{margin-bottom:15px}}
+
+/* The game is an explanatory illustration, not a reconstructed product screenshot. */
+.octi-hero-proof{font-size:14px;line-height:1.5;color:#493b58;margin:0 0 16px}
+.octi-game-concept{background:#211d2b;border-color:#6d5d83}
+.octi-game-concept svg{display:block;width:100%;height:auto}
+.octi-game-concept figcaption{background:#fff;color:#493b58}
+.octi-system figcaption{font-size:15px;color:#e2d7f2;font-weight:400}
+.octi-system-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(58px,.52fr) minmax(0,1.18fr) minmax(58px,.6fr) minmax(0,1fr);gap:8px;align-items:start}
+.octi-system-grid>.octi-flow-node,.octi-unity-node{min-height:174px}
+.octi-system-center{display:grid;gap:0;min-width:0}
+.octi-system-link{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:174px;text-align:center;font-size:11px;color:#d9c7ef;line-height:1.4;overflow-wrap:anywhere}
+.octi-arrow{font-size:28px;line-height:1.2;margin-bottom:5px}
+.octi-system-api-link{display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.3;gap:2px;padding:7px;color:#d9c7ef;font-size:11px}
+.octi-system-api-link span:first-child{font-size:25px;line-height:1}
+.octi-unity-node{background:#554472;border:1px solid #bd9fef}
+.octi-api-node{background:#352e43;border-color:#75618d}
+.octi-system .diagram-note{color:#c4b5d5;margin-top:12px}
+.octi-more-media .case-gallery{max-width:none}
+@media(max-width:850px){.octi-system-grid{grid-template-columns:1fr;gap:7px}.octi-system-grid>.octi-flow-node,.octi-unity-node{min-height:0}.octi-system-link{min-height:0;padding:5px;gap:4px}.octi-system-link .octi-arrow{transform:rotate(90deg);margin:0}.octi-system-center{gap:0}.octi-system-api-link{padding:10px}}
+
+.octi-link-route{display:none}
+@media(max-width:850px){.octi-link-route{display:block;font-size:12px;color:#f0e7fd;margin-bottom:3px}}
