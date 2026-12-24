@@ -28,87 +28,47 @@
   </nav>
 <main class="case-shell octi-page">
 <a class="case-back" href="index.html#selected-work">Back to selected work</a>
-<section class="case-hero" aria-labelledby="case-title">
+<section class="case-hero octi-compact-hero" aria-labelledby="case-title">
   <div class="case-hero-copy">
     <p class="case-eyebrow">Octi / Ultraviolet · Social AR &amp; multiplayer</p>
-    <h2 id="case-title">Bringing Unity multiplayer into a native iOS app</h2>
-    <p class="case-role">Unity Lead / Network Engineer <span>·</span> 2021–2022</p>
-    <p class="case-summary">I led the Unity-side development of a multiplayer prototype inside Octi’s existing iOS app, bringing existing accounts and digital inventory into a server-authoritative game.</p>
-    <p class="octi-hero-proof"><strong>Validated:</strong> 12 players on their own devices, connected to one server.</p>
+    <h2 id="case-title">Unity multiplayer inside a native iOS app</h2>
+    <p class="case-role">Unity Lead / Network Engineer · 2021–2022</p>
+    <p class="case-summary">I led Unity-side development of a multiplayer game prototype within Octi’s social AR app, reusing its existing accounts and digital inventory.</p>
+    <div class="octi-result"><strong>12-player playtest</strong><span>Real devices connected to one Mirror server on AWS Lightsail.</span></div>
     <a class="case-company-link" href="https://www.ultraviolet.club/" target="_blank" rel="noopener noreferrer">Company website</a>
   </div>
-  <figure class="case-media octi-game-concept">
-<svg viewBox="0 0 480 330" role="img" aria-labelledby="orb-vis-title orb-vis-desc" xmlns="http://www.w3.org/2000/svg">
-<title id="orb-vis-title">Concept illustration of the orb-collection prototype</title><desc id="orb-vis-desc">A schematic top-down arena with three sample players moving toward glowing orbs. The server maintains scores for the live leaderboard. This is an explanatory illustration, not original game footage.</desc>
-<defs><linearGradient id="arena-bg" x2="1" y2="1"><stop stop-color="#342742"/><stop offset="1" stop-color="#211d2d"/></linearGradient><pattern id="arena-grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#9680ae" stroke-width=".7" opacity=".26"/></pattern><radialGradient id="orb-glow"><stop stop-color="#fff8ca"/><stop offset=".35" stop-color="#ffd469"/><stop offset=".6" stop-color="#e5a84b"/><stop offset="1" stop-color="#e5a84b" stop-opacity="0"/></radialGradient></defs>
-<rect width="480" height="330" fill="#211d2b"/>
-<text x="24" y="29" fill="#d9c7ef" font-size="12" font-weight="700" letter-spacing="1.5">ORB COLLECTION · CONCEPT</text>
-<rect x="24" y="46" width="432" height="220" rx="15" fill="url(#arena-bg)" stroke="#75618d"/>
-<rect x="25" y="47" width="430" height="218" rx="14" fill="url(#arena-grid)"/>
-<path d="M54 86h89l21 23h100l19-23h143M54 233h78l23-24h161l26 24h84" stroke="#8876a2" stroke-width="1.5" fill="none" stroke-dasharray="4 6" opacity=".65"/>
-<g fill="url(#orb-glow)"><circle cx="112" cy="109" r="15"/><circle cx="238" cy="95" r="15"/><circle cx="389" cy="207" r="15"/><circle cx="218" cy="198" r="15"/><circle cx="356" cy="114" r="15"/><circle cx="81" cy="216" r="15"/></g>
-<g fill="none" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6"><path d="M145 159Q126 145 116 121" stroke="#7de5c7"/><path d="M323 183Q350 177 380 200" stroke="#dca7ff"/><path d="M229 145L237 111" stroke="#75b7fc"/></g>
-<g stroke="#a4f6e0" stroke-width="2"><circle cx="150" cy="166" r="16" fill="#236d64"/><path d="M150 157v17m-7-8h14" stroke-linecap="round"/></g><g stroke="#e3c4ff" stroke-width="2"><circle cx="318" cy="179" r="16" fill="#6b4694"/><path d="M318 170v17m-7-8h14" stroke-linecap="round"/></g><g stroke="#bcdcff" stroke-width="2"><circle cx="229" cy="145" r="16" fill="#305284"/><path d="M229 136v17m-7-8h14" stroke-linecap="round"/></g>
-<g font-size="13" font-weight="600" fill="#e8e0f2" text-anchor="middle"><text x="150" y="194">Player A</text><text x="318" y="207">Player B</text><text x="229" y="173">Player C</text></g>
-<rect x="24" y="282" width="432" height="28" rx="7" fill="#453858"/>
-<circle cx="42" cy="296" r="4.5" fill="#ffd469"/><text x="54" y="301" fill="#f1e9fa" font-size="13">Collect orbs</text><text x="174" y="301" fill="#c6aedb" font-size="15">→</text><text x="197" y="301" fill="#f1e9fa" font-size="13">Server scores</text><text x="307" y="301" fill="#c6aedb" font-size="15">→</text><text x="329" y="301" fill="#f1e9fa" font-size="13">Live leaderboard</text>
-</svg><figcaption>Gameplay concept illustration, not a screenshot of the original prototype.</figcaption></figure>
-</section>
-
-<section class="case-block octi-context" aria-labelledby="product">
-  <div class="octi-context-copy">
-    <p class="case-eyebrow">Product context</p>
-    <h3 id="product">From AR content to shared worlds</h3>
-    <p>Octi was a native iOS social video app with interactive AR content and engagement-based rewards. My shipped work included gesture-driven interactions, face/body tracking shaders, confetti and animated currency rewards.</p>
-    <h4>The new challenge</h4>
-    <p>Extend the experience into multiplayer without a separate app or account. Players would enter a Unity game from the social tab and bring their existing digital items into the shared world.</p>
-    <p>The embedded runtime increased the app size, so we reused the CMS to load assets on demand instead of bundling the catalog. Common avatar attachment points and per-item fitting offsets adapted existing AR wearables for the game.</p>
-  </div>
-  <div class="octi-visual-context">
-    <div class="octi-phones">
-      <figure class="case-media"><img src="Ultraviolet/Octi-Walkthrough-Create.jpg" alt="Octi App Store promotional screen showing AR content creation" loading="lazy"><figcaption>AR creation tools</figcaption></figure>
-      <figure class="case-media"><img src="Ultraviolet/Octi-Walkthrough-Feed.jpg" alt="Octi social video feed showing currency and wearable AR content" loading="lazy"><figcaption>Social feed and rewards</figcaption></figure>
-    </div>
-    <p class="octi-source">Released app context from <a href="https://www.youtube.com/watch?v=laL5QJK1gDI" target="_blank" rel="noopener noreferrer">mrhackio’s Octi walkthrough</a> (published preview stills).</p>
+  <div class="octi-hero-videos">
+    <figure class="case-media"><video controls muted playsinline preload="metadata" src="Ultraviolet/Octi Demo.mp4" poster="Ultraviolet/Octi-Gameplay-Poster.jpg" aria-label="Original multiplayer orb-collection game footage"></video><figcaption><strong>Multiplayer gameplay</strong><span>Orb collection, points and live rank</span></figcaption></figure>
+    <figure class="case-media"><video controls muted playsinline preload="metadata" src="Ultraviolet/RPReplay_Final1653077002.mp4" poster="Ultraviolet/Octi-Environment-Poster.jpg" aria-label="Original avatar and environment prototype footage"></video><figcaption><strong>Prototype environment</strong><span>Avatar movement and 3D spaces</span></figcaption></figure>
   </div>
 </section>
-
-<section class="case-block" aria-labelledby="workflow">
-  <p class="case-eyebrow">Architecture</p><h3 id="workflow">One account, from social app to live game</h3>
-  <figure class="case-diagram octi-architecture octi-system">
-    <figcaption>One signed-in account across two runtimes. The existing API handled account and inventory data; Mirror handled multiplayer state.</figcaption>
-    <div class="octi-system-grid">
-      <div class="octi-flow-node"><span class="octi-flow-label">Native app / Xcode</span><strong>iOS client</strong><p>Owns authentication and launches the Unity runtime.</p></div>
-      <div class="octi-system-link"><span aria-hidden="true" class="octi-arrow">↔</span><span><b class="octi-link-route">iOS ↔ Unity</b>Session identity<br>Return errors</span></div>
-      <div class="octi-system-center">
-        <div class="octi-flow-node octi-unity-node"><span class="octi-flow-label">My integration</span><strong>Unity client</strong><p>Validates profile, loads content, joins the lobby and displays gameplay.</p></div>
-        <div class="octi-system-api-link"><span aria-hidden="true">↕</span><span><b class="octi-link-route">Unity ↔ API / CMS</b>Account checks · content requests</span></div>
-        <div class="octi-flow-node octi-api-node"><span class="octi-flow-label">Existing backend</span><strong>API &amp; CMS</strong><p>Profile, inventory and digital asset catalog.</p></div>
-      </div>
-      <div class="octi-system-link"><span aria-hidden="true" class="octi-arrow">↔</span><span><b class="octi-link-route">Unity ↔ Game server</b>Gameplay events<br>Match state &amp; scores</span></div>
-      <div class="octi-flow-node"><span class="octi-flow-label">Mirror / Lightsail</span><strong>Game server</strong><p>Controls match state and evaluates collected orbs; sends live scores.</p></div>
+<section class="case-block octi-work" aria-labelledby="contributions">
+  <h3 id="contributions">What I built</h3>
+  <div class="octi-compact-contributions">
+    <article><h4>Native integration</h4><p>Defined the session interface with our iOS engineer. Implemented Unity as a Library, native messaging and pre-join profile validation.</p></article>
+    <article><h4>Multiplayer gameplay</h4><p>Built the Mirror server-side game manager for authoritative orb scoring, match state and live leaderboard updates.</p></article>
+    <article><h4>Mobile &amp; release pipeline</h4><p>Loaded CMS wearables on demand, kept game content lightweight and prototyped GameCI exports for weekly iOS releases.</p></article>
+  </div>
+  <figure class="octi-mini-diagram" aria-label="Logical architecture: iOS shares session with Unity, Unity requests profiles and assets from API and CMS, and exchanges gameplay data with Mirror game server">
+    <figcaption>Architecture <span>·</span> Prototype data flow</figcaption>
+    <div class="octi-mini-flow">
+      <div class="octi-mini-node"><b>Native iOS</b><small>Authentication</small></div>
+      <div class="octi-mini-arrow"><span aria-hidden="true">↔</span><small>Session / errors</small></div>
+      <div class="octi-mini-client"><div class="octi-mini-node octi-mini-highlight"><b>Unity client</b><small>Validate &amp; play</small></div><div class="octi-mini-backend"><span aria-hidden="true">↕</span><small>Profile / inventory / assets</small><div class="octi-mini-node"><b>API &amp; CMS</b></div></div></div>
+      <div class="octi-mini-arrow"><span aria-hidden="true">↔</span><small>Events / scores</small></div>
+      <div class="octi-mini-node"><b>Mirror server</b><small>Match authority</small></div>
     </div>
-    <div class="octi-flow-footer"><span><b>Pre-join gate:</b> Failed profile or identity validation returned an error to iOS; successful validation allowed the client to connect.</span></div>
-    <p class="diagram-note">Logical component diagram of the prototype. Not a production deployment topology.</p>
+    <div class="octi-mobile-flow"><p><b>iOS ↔ Unity ↔ Mirror server</b></p><p>Unity ↔ API / CMS: profile, inventory and assets</p></div>
   </figure>
+  <p class="octi-next-step"><strong>Next milestone:</strong> profile launch latency and automate network tests before implementing matchmaking.</p>
 </section>
-
-<section class="case-block" aria-labelledby="contributions">
-  <h3 id="contributions">Engineering decisions</h3>
-  <div class="octi-engineering">
-    <article><h4>Native session integration</h4><p>I defined the data exchanged with our iOS engineer and implemented the Unity side using Unity as a Library and UnitySendMessage. My pre-connection API checks ensured the player identity matched and the profile could load before allowing a game connection.</p></article>
-    <article><h4>Authoritative game state</h4><p>I developed the server-side game manager for the orb-collection prototype. Mirror synchronized match state and the live leaderboard, while the server evaluated each player’s collected orbs and controlled gameplay state.</p></article>
-    <article><h4>Mobile performance</h4><p>We chose simple mechanics, minimal physics, lightweight geometry and baked environment lighting, reserving real-time lights for avatars. We iterated on avatar topology, animation and Shader Graph materials targeting Metal to preserve frame-rate headroom.</p></article>
-    <article><h4>Release tooling</h4><p>I owned the Unity build handoff to the weekly iOS release cycle. I prototyped a GameCI export workflow with source checkout and cached asset imports as an alternative to manual handoffs. The native team handled the final Xcode integration.</p></article>
+<section class="case-block octi-ar-strip" aria-labelledby="released">
+  <div>
+    <p class="case-eyebrow">Released app</p><h3 id="released">AR &amp; visual effects</h3>
+    <p>Created gesture-driven interactions, tracking shaders, confetti and animated currency rewards for Octi’s social video experience.</p>
+    <!-- Source of released-app context stills: https://www.youtube.com/watch?v=laL5QJK1gDI -->
   </div>
+  <div class="octi-ar-images"><span class="octi-context-crop"><img src="Ultraviolet/Octi-Walkthrough-Create.jpg" alt="Released app AR creation tools" loading="lazy"></span><span class="octi-context-crop"><img src="Ultraviolet/Octi-Walkthrough-Feed.jpg" alt="Released app social feed and currency" loading="lazy"></span></div>
 </section>
-
-<section class="case-outcome octi-results" aria-labelledby="outcome">
-  <p class="case-eyebrow">Prototype validation</p><h3 id="outcome">A working native-to-game experience</h3>
-  <p>Our largest manual playtest connected 12 devices to one Mirror server. The prototype demonstrated native-to-Unity launch, existing account integration and multiplayer scoring.</p>
-  <p>The next milestone would have been measured launch latency and automated gameplay/network tests before GameLift session allocation and matchmaking.</p>
-</section>
-
-<section class="case-block octi-more-media" aria-labelledby="gallery"><h3 id="gallery">Shipped AR and visual effects work</h3><p class="case-gallery-note">Original portfolio footage serves as context for my gesture-driven interactions, tracking shaders and reward effects. These clips are not recordings of the orb-game prototype.</p><div class="case-gallery"><figure class="case-media"><video controls playsinline preload="metadata" src="Ultraviolet/Octi Demo.mp4" poster="Ultraviolet/Octi_Screenshot.jpg" aria-label="Released Octi AR app demonstration"></video><figcaption>Released Octi app demo: AR content creation and interactive effects.</figcaption></figure><figure class="case-media"><video controls playsinline preload="metadata" src="Ultraviolet/RPReplay_Final1653077002.mp4" aria-label="Mobile interaction footage"></video><figcaption>Additional mobile interaction footage.</figcaption></figure></div></section>
 <div class="case-more"><a href="index.html#selected-work" class="portfolio-action">All professional work</a><a href="case-evara.html" class="portfolio-action portfolio-action-primary">Next: Evara VR</a></div>
 </main></body></html>
