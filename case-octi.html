@@ -45,9 +45,9 @@
 <section class="case-block octi-work" aria-labelledby="contributions">
   <h3 id="contributions">What I built</h3>
   <div class="octi-compact-contributions">
-    <article><h4>Native integration</h4><p>Defined the session interface with our iOS engineer. Implemented Unity as a Library, native messaging and pre-join profile validation.</p></article>
+    <article><h4>Native integration</h4><p>Defined the session interface with our iOS engineer. Implemented the Unity-side bridge using Unity as a Library and UnitySendMessage, with pre-join profile validation.</p></article>
     <article><h4>Multiplayer gameplay</h4><p>Built the Mirror server-side game manager for authoritative orb scoring, match state and live leaderboard updates.</p></article>
-    <article><h4>Mobile &amp; release pipeline</h4><p>Loaded CMS wearables on demand, kept game content lightweight and prototyped GameCI exports for weekly iOS releases.</p></article>
+    <article><h4>Mobile &amp; release pipeline</h4><p>Loaded CMS assets on demand, used baked lighting and minimal physics, and prototyped GameCI exports for weekly iOS releases.</p></article>
   </div>
   <figure class="octi-mini-diagram" aria-label="Logical architecture: iOS shares session with Unity, Unity requests profiles and assets from API and CMS, and exchanges gameplay data with Mirror game server">
     <figcaption>Architecture <span>·</span> Prototype data flow</figcaption>
@@ -64,8 +64,8 @@
 </section>
 <section class="case-block octi-ar-strip" aria-labelledby="released">
   <div>
-    <p class="case-eyebrow">Released app</p><h3 id="released">AR &amp; visual effects</h3>
-    <p>Created gesture-driven interactions, tracking shaders, confetti and animated currency rewards for Octi’s social video experience.</p>
+    <p class="case-eyebrow">Released app</p><h3 id="released">AR, visual effects &amp; content pipeline</h3>
+    <p>Created gesture-driven interactions, tracking shaders, confetti and animated currency rewards. Built the AR backdrop pipeline, staging seasonal scenes in Blender and rendering them as equirectangular projections.</p>
     <!-- Source of released-app context stills: https://www.youtube.com/watch?v=laL5QJK1gDI -->
   </div>
   <div class="octi-ar-images"><span class="octi-context-crop"><img src="Ultraviolet/Octi-Walkthrough-Create.jpg" alt="Released app AR creation tools" loading="lazy"></span><span class="octi-context-crop"><img src="Ultraviolet/Octi-Walkthrough-Feed.jpg" alt="Released app social feed and currency" loading="lazy"></span></div>
