@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>FiveMics | Howard Park</title><meta name="description" content="Cross-platform account onboarding, Cognito email verification and AWS game backend development for FiveMics."><link rel="stylesheet" href="stylesheet_main.css"><link rel="stylesheet" href="case-studies.css"><link rel="stylesheet" href="compact-cases.css"></head>
+<body class="case-page compact-case-page five-case-page" style="--case-accent:#8a4c37;--case-tint:#f5ece7">
+<div class="header" id="top">
+    <div class="name">
+      <h1>HOWARD PARK</h1>
+      <p class="site-tagline">Unity Engineer <span aria-hidden="true">|</span> Interactive 3D Experiences, Interfaces &amp; Tools</p>
+      <p class="location">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" /></svg>
+        Los Angeles, CA
+      </p>
+    </div>
+
+      <div class="header-links">
+        <div class="contact-icons">
+          <a href="mailto:howard.park@nyu.edu" title="Email" class="icon-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" /></svg></a>
+          <a href="https://www.linkedin.com/in/howardjaypark/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="icon-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" /></svg></a>
+          <a href="Howard Park - Resume.pdf" target="_blank" rel="noopener noreferrer" title="Resume" class="icon-link resume-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" /></svg></a>
+        </div>
+      </div>
+    </div>
+
+  <nav class="site-nav" aria-label="Portfolio">
+    <a href="index.html" class="nav-link">Professional</a>
+    <a href="personal-projects.html" class="nav-link">Personal Projects</a>
+    <a href="about-me.html" class="nav-link">About Me</a>
+    <!-- <a href="devlog.html" class="nav-link">Tower Arena Devlog</a> -->
+  </nav>
+<main class="case-shell compact-case-shell">
+<a class="case-back" href="index.html#selected-work">Back to selected work</a>
+<section class="case-hero compact-hero" aria-labelledby="case-title">
+  <div class="case-hero-copy"><p class="case-eyebrow">FiveMics · Multiplayer backend &amp; identity</p><h2 id="case-title">Cross-platform account &amp; onboarding backend</h2><p class="case-role">Network Engineer · 2022–2023</p><p class="case-summary">I authored the backend for the digital card game, covering gameplay services, account creation, user data and multi-platform support.</p><div class="compact-proof"><strong>Working onboarding prototype</strong><span>Desktop, iOS and Android · sign up, verify email, choose a deck and enter the game.</span></div><a class="case-company-link" href="https://fivemics.io/" target="_blank" rel="noopener noreferrer">Company website</a></div>
+  <figure class="compact-portrait-gallery" aria-label="FiveMics original onboarding screenshots"><div class="compact-portraits"><div><img src="FiveMics/1.jpg" alt="FiveMics title screen"><small>Game entry</small></div><div><img src="FiveMics/3.jpg" alt="Create your account and choose avatar screen"><small>Player profile</small></div><div><img src="FiveMics/2.jpg" alt="Starter deck selection screen"><small>Deck selection</small></div></div><figcaption>Original prototype onboarding screens</figcaption></figure>
+</section><section class="case-block compact-work" aria-labelledby="contributions"><h3 id="contributions">What I built</h3><div class="compact-contributions"><article><h4>Identity and verification</h4><p>Implemented account registration and email verification with AWS Cognito, including checks for unique usernames.</p></article><article><h4>User data and backend</h4><p>Authored player-data and gameplay backend systems using AWS services including API Gateway, Lambda and DynamoDB.</p></article><article><h4>Cross-platform onboarding</h4><p>Built a working end-to-end flow for desktop, iOS and Android that let users choose a starter deck and launch the game with their account.</p></article></div><figure class="compact-diagram"><figcaption>Onboarding prototype · logical service map</figcaption><div class="compact-flow"><div class="compact-node"><b>Unity clients</b><small>Desktop · iOS · Android</small></div><span class="compact-arrow" aria-hidden="true">→</span><div class="compact-node"><b>AWS identity + APIs</b><small>Cognito · API Gateway · Lambda</small></div><span class="compact-arrow" aria-hidden="true">→</span><div class="compact-node"><b>DynamoDB</b><small>Player profile data</small></div></div><div class="compact-flow-mobile"><p>Desktop, iOS, Android → AWS identity and APIs → DynamoDB player data</p></div></figure><p class="compact-note"><strong>Prototype scope:</strong> the working demo covers account creation and onboarding; gameplay services are not shown here.</p></section><div class="case-more"><a href="index.html#selected-work" class="portfolio-action">All professional work</a><a href="case-nyu-tandon.html" class="portfolio-action portfolio-action-primary">Next: NYU Tandon Online</a></div>
+</main></body></html>
