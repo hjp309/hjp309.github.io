@@ -7,6 +7,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Howard Park — Personal Projects</title>
   <link rel="stylesheet" href="stylesheet_main.css">
+  <style>
+    .autobattle-visual{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:12px;aspect-ratio:16/9;border-radius:6px;padding:clamp(12px,2vw,22px);box-sizing:border-box;background:#202b35;color:#f2f5f7;text-decoration:none;border:1px solid #354b5b;min-width:0}
+    .autobattle-visual .autobattle-visual-kicker{margin:0;font-size:10px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#b5d7d6}
+    .autobattle-visual strong{font-size:clamp(17px,2vw,23px);line-height:1.12;color:#fff}
+    .autobattle-flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:4px;align-items:center}
+    .autobattle-flow span:not(.autobattle-arrow){background:#314759;border:1px solid #5b7886;border-radius:5px;padding:7px 3px;font-size:11px;line-height:1.3;font-weight:600;text-align:center;overflow-wrap:anywhere}
+    .autobattle-arrow{font-size:12px;color:#b5d7d6}
+    .autobattle-visual small{font-size:11px;color:#c0d1d9;line-height:1.4}
+    .autobattle-visual:hover{border-color:#aac7c6}
+    .autobattle-visual:focus-visible,.autobattle-link:focus-visible{outline:3px solid #187a60;outline-offset:3px}
+    .autobattle-link{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#fff!important;background:#214833;border-radius:6px;padding:10px 12px;line-height:1.3;text-decoration:none;margin-top:11px}
+    .autobattle-link:hover{text-decoration:underline;text-underline-offset:3px}
+    .autobattle-access{font-size:12px;line-height:1.45;color:#57635b;margin:7px 0 0}
+  </style>
 </head>
 
 <body>
@@ -127,6 +141,23 @@
           </div>
           <p class="project-summary" title="The Tower">
             3rd person hero shooter project, featuring fluid animation, gunplay, and abilities. </p>
+        </div>
+      </section>
+
+      <!-- AUTOBATTLE -->
+      <section class="project" id="autobattle">
+        <a class="autobattle-visual" href="https://www.roblox.com/games/140461113322485/AutoBattle" target="_blank" rel="noopener noreferrer" aria-label="View AutoBattle on Roblox">
+          <p class="autobattle-visual-kicker">Roblox prototype · System overview</p>
+          <strong>AutoBattle</strong>
+          <div class="autobattle-flow" aria-label="Server simulation sends compressed snapshots to client rendering"><span>Server<br>simulation</span><span class="autobattle-arrow" aria-hidden="true">→</span><span>Network<br>snapshots</span><span class="autobattle-arrow" aria-hidden="true">→</span><span>Client<br>rendering</span></div>
+          <small>Conceptual architecture, not gameplay footage.</small>
+        </a>
+        <div class="project-info">
+          <h2 class="project-title">AutoBattle (WIP)</h2>
+          <div class="project-meta"><h3 class="project-role">Creator / AI-assisted development</h3><span class="project-date">2026</span></div>
+          <p class="project-summary">Directed an AI-assisted Roblox autobattler prototype with server-authoritative simulation, shared navigation, compressed multiplayer replication and automated balance tests.</p>
+          <a class="autobattle-link" href="https://www.roblox.com/games/140461113322485/AutoBattle" target="_blank" rel="noopener noreferrer">View on Roblox <span aria-hidden="true">↗</span></a>
+          <p class="autobattle-access">Prototype; play access depends on Roblox account and experience settings.</p>
         </div>
       </section>
 
